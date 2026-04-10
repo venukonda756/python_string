@@ -1,0 +1,18 @@
+s="   The syntax of python is very easy to understand and easy write.    "
+print(s.strip())
+print(s.lstrip())
+print(s.rstrip())
+s1="**python**"
+print(s1.strip("*"))
+print(s1.lstrip("*"))
+print(len(s))
+print(len(s1))
+print(s.find("java"))
+print(s1.find("java"))
+print(s.index("is"))
+print(s.rfind("easy"))
+#print(s.lfind("easy"))
+#print(s.index("java"))
+print(s.count("easy"))
+print(s1.replace('python',"java"))
+print(s1.split())
